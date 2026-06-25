@@ -1,0 +1,15 @@
+# Environment files
+.env
+*.env
+
+# Python virtual environment
+myenv/
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# IDEs and OS files
+.vscode/
+.DS_Store
